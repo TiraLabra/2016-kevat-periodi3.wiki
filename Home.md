@@ -36,8 +36,32 @@ Opiskelija, joka haluaa suorittaa kurssin viiden opintopisteen arvoisesti keskus
 * Testaa ja raportoi muutaman optimoinnin/muutoksen tuoma vaihtelu ohjelman suorituskykyyn.
 * Voiko algoritmin aikavaativuutta parantaa lisäämällä tilavaativuutta? Miten?
 
-## Arvosteluperusteet
-(tulossa)
+## Arvosteluperusteet (alustava)
+* Ohjelma: 30 p
+   * Toimivuus 10 p
+   * Testaus 10 p
+   * Dokumentoiva koodi (JavaDoc sekä itsedokumentoiva) 5 p
+   * Ohjelmakoodin selkeys 5 p
+
+* Dokumentaatio 10 p
+   * Aiheen määrittely 2p
+   * Ongelman toteutus 3p
+   * Testaus 3p (myös suorituskykytestaus!)
+   * Käyttöohje 2p
+
+* Arvostelu kurssin aikana 20p
+    * Vertaisarvioinnit 2 * 2p = 4p
+    * Viikkopalautukset 1p +  5 x 3p = 16 p
+
+(Yhteensä 60 p)
+
+Kurssin hyväksytysti suorittaminen vaatii ohjelmalta itsetoteutettuja tietorakenteita sekä toiminnallisuutta. Kukin työ arvioidaan omana kokonaisuutenaan, alla viitteelliset pisterajat.
+
+* 5: 50 p
+* 4: 45 p
+* 3: 40 p
+* 2: 35 p
+* 1: 30 p
 
 
 
