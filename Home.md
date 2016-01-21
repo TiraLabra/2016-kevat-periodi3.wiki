@@ -1,7 +1,7 @@
 # Tietorakenteiden harjoitustyö kevät 2016 periodi 3
 ## Ohjaaja
 
-* Titti Malmivirta (tmalmivi at cs.helsinki.fi, osyn @ IRCNet)
+* Titti Malmivirta (tmalmivi at cs.helsinki.fi)
 
 ## Aloitustilaisuus
 Kaikille pakollinen aloitustilaisuus perjantaina 22.1. klo 12-14 luokassa B119. Jos paikalle pääseminen on täysin mahdotonta, ota yhteyttä ohjaajaan etukäteen. 
