@@ -1,7 +1,7 @@
 ## Aloitus
 Kaikki palautukset tehdään githubin kautta, eli mitään ei siis palauteta esim. sähköpostitse. Tee harjoitustyöllesi repositorio githubiin ja rekisteröidy tämän jälkeen labtooliin.
 
-Ohjeet labtoolin käyttöön [täällä](https://github.com/TiraLabra/2016-kevat-periodi3/wiki/Labtool).
+Ohjeet labtoolin käyttöön [täällä](Labtool).
 
 ## Viikkopalautukset
 Osa kurssipisteistä tulee harjoitustyön viikottaisen edistymisen perusteella. Varmista viikottaisen deadlinen lähestyessä, että repositoriosi on ajantasalla ja lisää sinne viikkoraportti. Edistymistä katsotaan vain kerran viikossa, mutta muutokset kannattaa pushata repositorioon vähintään joka kehityspäivän lopuksi. 
