@@ -10,7 +10,7 @@ Kaikille pakollinen aloitustilaisuus perjantaina 22.1. klo 12-14 luokassa B119. 
 Kurssin IRC-kanava on **#tiralabra** @IRCnet.
 
 ## Ohjaus
-Ei kiinteitä ohjausaikoja, sovi tarvittaessa ohjaajan kanssa. 
+Ei kiinteitä ohjausaikoja, sovi ohjaajan kanssa. 
 
 ## Demotilaisuudet
 Kurssin viimeisellä viikolla, tarkka aika ilmoitetaan myöhemmin. 
@@ -20,7 +20,7 @@ Kurssin työmäärä on opintopisteiden (4) perusteella n. 107 tuntia. Varaudu s
  
 Kurssilla opiskelija toteuttaa ohjelman, joka ratkaisee jonkin ohjelmointiongelman. Ongelmanratkaisuun käytetään sopivia algoritmeja sekä tietorakenteita. Oppimismatriisin tiedoista poiketen, opiskelja valitsee ratkaistavan ongelman yhdessä ohjaajan kanssa. Suoritus ei edellytä oman algoritmin kehittämistä. Tämäkin on mahdollista, mikäli opiskelija haluaa haastavamman aiheen. Keskeistä työssä on, että ohjelma on toimiva ja tehokas. Sen tulee kaikissa tapauksissa antaa nopeasti oikea vastaus. Työn aiheesta riippuu, miten suuria tapauksia ohjelman tulee pystyä käsittelemään. Tämä sovitaan ohjaajan kanssa. Mahdollisia aiheita voi katsoa [täältä](Aiheita).
 
-Kurssi pidetään osittain verkkokurssina, kaikki viikoittaiset palautukset tapahtuvat verkon kautta. Ainoa pakollinen tapaaminen laitoksella on aloitusluento sekä loppudemot. Lisätietoa palautuksista tulossa [tänne](https://github.com/TiraLabra/2016-kevat-periodi3/wiki/Palautukset).
+Kurssi pidetään osittain verkkokurssina, kaikki viikoittaiset palautukset tapahtuvat verkon kautta. Ainoa pakollinen tapaaminen laitoksella on aloitusluento sekä loppudemot. Lisätietoa palautuksista tulossa [tänne](Palautukset).
 
 Ohjelma toteutetaan **ohjaajan hyväksymällä** kielellä (esim. Java, C), sen ohjelmointikäytänteitä noudattaen. 
 
