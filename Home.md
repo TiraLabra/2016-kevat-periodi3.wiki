@@ -13,7 +13,7 @@ Kurssin IRC-kanava on **#tiralabra** @IRCnet.
 Ei kiinteitä ohjausaikoja, sovi ohjaajan kanssa. 
 
 ## Demotilaisuudet
-Kurssin viimeisellä viikolla, tarkka aika ilmoitetaan myöhemmin. 
+Kaikille pakollinen demotilaisuus järjestetään viimeisellä viikolla. Tarkka aika ilmoitetaan/sovitaan myöhemmin. 
 
 ## Kurssin suorittaminen
 Kurssin työmäärä on opintopisteiden (4) perusteella n. 107 tuntia. Varaudu siis käyttämään työhön 15-20 tuntia viikossa jokaisella viikolla.
