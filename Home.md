@@ -16,7 +16,7 @@ Ei kiinteitä ohjausaikoja, sovi ohjaajan kanssa.
 Kaikille pakollinen demotilaisuus järjestetään viimeisellä viikolla. Tarkka aika ilmoitetaan/sovitaan myöhemmin. 
 
 ## Kurssin suorittaminen
-Kurssin työmäärä on opintopisteiden (4) perusteella n. 107 tuntia. Varaudu siis käyttämään työhön 15-20 tuntia viikossa jokaisella viikolla.
+Kurssin työmäärä on opintopisteiden (4) perusteella n. 107 tuntia. Varaudu siis käyttämään työhön 15-20 tuntia viikossa jokaisella viikolla. Työn pitää edetä joka viikko kurssin alussa ohjaajan kanssa sovitun aikataulun mukaan. Oletuksena käytetään kurssin yleistä [aikataulua](Aikataulu).
  
 Kurssi pidetään osittain verkkokurssina, kaikki viikoittaiset palautukset tapahtuvat verkon kautta. Ainoa pakollinen tapaaminen laitoksella on aloitusluento sekä loppudemot. Lisätietoa palautuksista [täällä](Palautukset).
 
