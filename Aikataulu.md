@@ -40,7 +40,7 @@
 # Viikko 5:
 * Toiset vertaisarvioinnit jaetaan viikon palautuksen jälkeen
 
-* Palautus 5: maanantai 22.2. klo 23.59
+* Palautus 5: keskiviikko 24.2. klo 23.59
    * Dokumentaatio: Kirjoitettu koodi kommentoitua. Toteutus- ja testausdokumentaatiota kirjoitettu.
    * Viikkoraportti numero 5
    * Ohjelma: Tietorakenteet ja algoritmit toteutettu itse, optimointia mahdollisesti aloitettu.
@@ -48,16 +48,17 @@
 
 # Viikko 6:
 
-* Palautus 6: maanantai 29.2. klo 23.59
+* Palautus 6: keskiviikko 2.3. klo 23.59
     * Vertaisarviointi tehtynä
     * Dokumentaatio, ohjelma, testaus: Kaikki edenneet tai valmiita. Suorituskyky- tai muuta aiheeseen sopivaa testausta tehty ja raportoitu.
     * Viikkoraportti numero 6
  
 # Viikko 7:
 
+* Viimeistely
 * Demotilaisuus (aika ja paikka ilmoitetaan myöhemmin).
 
-# LOPULLINEN PALAUTUS maanantai 7.3. klo 23.59
+# LOPULLINEN PALAUTUS sunnuntai 13.3. klo 23.59
 * Dokumentaatio: 
     * 100% kommentoitu koodi (jos käytit Javaa, generoi Javadoc ja lisää palautukseen)
     * Valmiit dokumentit:
