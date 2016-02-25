@@ -56,7 +56,7 @@
 # Viikko 7:
 
 * Viimeistely
-* Demotilaisuus (aika ja paikka ilmoitetaan myöhemmin).
+* Demotilaisuus keskiviikkona 2.3. klo 10-12 huoneessa A319.
 
 # LOPULLINEN PALAUTUS sunnuntai 13.3. klo 23.59
 * Dokumentaatio: 
